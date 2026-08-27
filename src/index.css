@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+.font-dancing {
+  font-family: 'Dancing Script', cursive, sans-serif;
+}
+
+.font-playfair {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-poppins {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Animación de latido suave */
+@keyframes heartBeat {
+  0% { transform: scale(1); }
+  14% { transform: scale(1.15); }
+  28% { transform: scale(1); }
+  42% { transform: scale(1.25); }
+  70% { transform: scale(1); }
+}
+
+.animate-heartbeat {
+  animation: heartBeat 1.8s infinite ease-in-out;
+}
+
+/* Animación de flotación suave */
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(2deg); }
+}
+
+.animate-float {
+  animation: floatSlow 5s infinite ease-in-out;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 25px rgba(244, 114, 182, 0.4), 0 0 50px rgba(251, 191, 36, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(244, 114, 182, 0.7), 0 0 70px rgba(251, 191, 36, 0.4);
+  }
+}
+
+.glow-romantic {
+  animation: pulseGlow 4s infinite ease-in-out;
+}
+
+/* Fondo degradado romántico con efecto aurora */
+.bg-romantic-gradient {
+  background: radial-gradient(circle at 20% 20%, rgba(255, 228, 230, 0.9) 0%, rgba(253, 242, 248, 0.8) 40%, rgba(243, 232, 255, 0.85) 75%, rgba(254, 249, 195, 0.4) 100%);
+}
+
+/* Estilo para tarjetas con efecto vidrio esmerilado romántico */
+.glass-romantic {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.glass-romantic-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(253, 164, 175, 0.3);
+}

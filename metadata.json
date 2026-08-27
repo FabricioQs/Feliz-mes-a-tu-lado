@@ -1,0 +1,6 @@
+{
+  "name": "Aniversario 1 Mes - Sorpresa Romántica",
+  "description": "Página web romántica e interactiva para celebrar el primer mes de aniversario con galería de recuerdos, cuenta regresiva, efectos de partículas, música y revelación de mensajes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
